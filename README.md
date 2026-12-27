@@ -88,23 +88,12 @@ Solar energy adoption in urban areas is hindered not by lack of sunlight, but by
 
 ## 🤖 ML Models
 
-| Model                   | Purpose                            | Performance                |
-| ----------------------- | ---------------------------------- | -------------------------- |
-| Gradient Boosting + NWP | 48h production forecast            | MAE: 3.2% of peak capacity |
-| Isolation Forest        | Panel fault detection              | Precision: 93%             |
-| LSTM                    | Battery state-of-charge prediction | RMSE: 1.8%                 |
-| XGBoost                 | Demand forecast (feeds MPC)        | MAE: 4.1%                  |
-
----
-
-## 📊 Simulated Impact (100 Building District)
-
-| Metric                 | Without SolarGrid | With SolarGrid |
-| ---------------------- | ----------------- | -------------- |
-| Solar self-consumption | 54%               | **83%**        |
-| Grid import reduction  | —                 | **41%**        |
-| Annual CO₂ offset      | 180 tons          | **276 tons**   |
-| Curtailed energy waste | 22%               | **4%**         |
+| Model                   | Purpose                            |
+| ----------------------- | ---------------------------------- |
+| Gradient Boosting + NWP | 48h production forecast            |
+| Isolation Forest        | Panel fault detection              |
+| LSTM                    | Battery state-of-charge prediction |
+| XGBoost                 | Demand forecast (feeds MPC)        |
 
 ---
 
